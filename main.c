@@ -1,8 +1,10 @@
 #include <stdio.h>
 
-int main()
-{
-    printf("Hello, World!!\n");
-    
-    return 0;
+main(){
+    int x,y;
+    printf("Enter two numbers:\n");
+    scanf("%d", &x);
+    scanf("%d", &y);
+    printf("Hello\n");
+    getchar();
 }
